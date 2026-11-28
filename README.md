@@ -17,7 +17,7 @@
 | :--- | :--- | :--- |
 | **[`NixOS-Dotfiles`](https://github.com/Irgendeinwer/NixOS-Dotfiles)** | System Config | Flake-driven multi-host setup, custom modules, and reproducible desktop environment. |
 | **[`irgendeinwer.github.io`](https://irgendeinwer.github.io)** | Web Hub | Gruvbox-styled hub featuring live Fastfetch host specs and interactive namespace builder. |
-| **[`MissNix`](https://github.com/Irgendeinwer/MissNix)** | Desktop App | A desktop release radar for your local music library — scan your folders, track favorite artists, and miss nothing. |
+| **[`MissNix`](https://github.com/Irgendeinwer/MissNix)** | Desktop App | A desktop release radar for your local music library: scan your folders, track favorite artists, and miss nothing. |
 
 ---
 
