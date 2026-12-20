@@ -8,7 +8,7 @@
     <path d="M9.882 16.18l1.354 2.332 3.192.006 2.215 3.865 1.363-.002.668-1.156-1.557-2.713 3.137.008 1.32-2.34H9.881Z" fill="#945e80"/>
   </g>
   <text x="82" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="31" font-weight="600" fill="#1f2328" letter-spacing="-0.5">Irgendeinwer</text>
-  <text x="82" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" fill="#59636e">NixOS, small tools, local music and audio.</text>
+  <text x="82" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" fill="#59636e">NixOS, useful tools, local music and audio.</text>
   <rect x="488" y="22" width="82" height="28" rx="14" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/><circle cx="502" cy="36" r="3.5" fill="#45707a"/><text x="513" y="40.2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#1f2328">Nix</text>
   <rect x="578" y="22" width="82" height="28" rx="14" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/><circle cx="592" cy="36" r="3.5" fill="#b47109"/><text x="603" y="40.2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#1f2328">Python</text>
   <rect x="488" y="58" width="82" height="28" rx="14" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/><circle cx="502" cy="72" r="3.5" fill="#6c782e"/><text x="513" y="76.2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#1f2328">Shell</text>

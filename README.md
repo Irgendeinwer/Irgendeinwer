@@ -1,5 +1,5 @@
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-v3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/banner-v3-light.svg"><img alt="Irgendeinwer: NixOS, small tools, local music and audio" src="assets/banner-v3-dark.svg" width="98%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-v3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/banner-v3-light.svg"><img alt="Irgendeinwer: NixOS, useful tools, local music and audio" src="assets/banner-v3-dark.svg" width="98%"></picture>
 
 <br>
 
