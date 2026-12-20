@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="156" height="34" viewBox="0 0 156 34" role="img" aria-label="@irgendeinwer">
-  <rect x="0.5" y="0.5" width="155" height="33" rx="7" fill="#f2e5bc" stroke="#d5c4a1" stroke-width="1"/>
-  <g transform="translate(12 9)" fill="none" stroke="#945e80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M3.2 4.5C4.8 3.6 6.2 3.3 8 3.3s3.2.3 4.8 1.2c.8 1.7 1.2 3.7 1.2 6.2-1.1 1-2.4 1.6-3.8 1.9l-.8-1.4c-.5.1-1 .2-1.4.2s-.9-.1-1.4-.2l-.8 1.4C4.4 12.3 3.1 11.7 2 10.7c0-2.5.4-4.5 1.2-6.2z"/><circle cx="6" cy="8.2" r="0.9" fill="#945e80" stroke="none"/><circle cx="10" cy="8.2" r="0.9" fill="#945e80" stroke="none"/>
-  </g>
-  <text x="36" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#3c3836">@irgendeinwer</text>
-</svg>
