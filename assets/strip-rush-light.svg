@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="788" height="46" viewBox="0 0 788 46" role="img" aria-label="shub39/Rush">
+  <rect x="0.5" y="0.5" width="787" height="45" rx="9" fill="#f2e5bc" stroke="#d5c4a1" stroke-width="1"/>
+  <g transform="translate(20 15)" fill="none" stroke="#945e80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="4.5" cy="11.5" r="2"/><circle cx="11.5" cy="10" r="2"/><path d="M6.5 11.5V3.5l7-1.5v8"/>
+  </g>
+  <text x="46" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#7c6f64">elsewhere</text>
+  <text x="128" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#3c3836">shub39/Rush</text>
+  <text x="236" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#665c54">synced lyrics</text>
+  <text x="768" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#7c6f64" text-anchor="end">&#8599;</text>
+</svg>

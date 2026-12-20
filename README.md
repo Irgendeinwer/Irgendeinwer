@@ -1,64 +1,72 @@
 <div align="center">
 
-# Irgendeinwer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="Irgendeinwer" src="assets/hero-dark.svg" width="788">
+</picture>
 
-[![Hub](https://img.shields.io/badge/hub-irgendeinwer.github.io-b8bb26?style=flat-square&logo=githubpages&logoColor=ebdbb2&labelColor=282828)](https://irgendeinwer.github.io/)
-[![NixOS](https://img.shields.io/badge/system-NixOS-8ec07c?style=flat-square&logo=nixos&logoColor=ebdbb2&labelColor=282828)](https://github.com/Irgendeinwer/NixOS-Dotfiles)
-[![Hyprland](https://img.shields.io/badge/wm-Hyprland-fe8019?style=flat-square&logo=wayland&logoColor=ebdbb2&labelColor=282828)](https://github.com/Irgendeinwer/NixOS-Dotfiles)
-[![Theme](https://img.shields.io/badge/palette-Gruvbox_Dark-fabd2f?style=flat-square&labelColor=282828)](https://irgendeinwer.github.io/)
+<br><br>
 
-</div>
+<a href="https://github.com/Irgendeinwer/MissNix">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-missnix-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/card-missnix-light.svg">
+    <img alt="MissNix: local music release radar" src="assets/card-missnix-dark.svg" width="256">
+  </picture>
+</a>&nbsp;&nbsp;<a href="https://irgendeinwer.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-site-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/card-site-light.svg">
+    <img alt="irgendeinwer.github.io: pages and small tools" src="assets/card-site-dark.svg" width="256">
+  </picture>
+</a>&nbsp;&nbsp;<a href="https://github.com/Irgendeinwer/NixOS-Dotfiles">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-dotfiles-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/card-dotfiles-light.svg">
+    <img alt="NixOS-Dotfiles: flake and host configs" src="assets/card-dotfiles-dark.svg" width="256">
+  </picture>
+</a>
 
----
+<br><br>
 
-### Featured Repositories
+<a href="https://github.com/shub39/Rush">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/strip-rush-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/strip-rush-light.svg">
+    <img alt="shub39/Rush: synced lyrics" src="assets/strip-rush-dark.svg" width="788">
+  </picture>
+</a>
 
-| Repository | Focus | Highlights |
-| :--- | :--- | :--- |
-| **[`NixOS-Dotfiles`](https://github.com/Irgendeinwer/NixOS-Dotfiles)** | System Config | Flake-driven multi-host setup, custom modules, and reproducible desktop environment. |
-| **[`irgendeinwer.github.io`](https://irgendeinwer.github.io)** | Web Hub | Gruvbox-styled hub featuring live Fastfetch host specs and interactive namespace builder. |
-| **[`MissNix`](https://github.com/Irgendeinwer/MissNix)** | Desktop App | A desktop release radar for your local music library: scan your folders, track favorite artists, and miss nothing. |
+<br><br>
 
----
-
-### Activity & Telemetry
-
-<div align="center">
-
-<!-- Gruvbox Activity Wave Graph with Rounded Corners & Custom Header -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=irgendeinwer&bg_color=282828&color=a89984&line=b8bb26&point=fe8019&area=true&area_color=b8bb26&title_color=fabd2f&border_color=3c3836&radius=8&custom_title=Telemetry%20%2F%2F%20Contribution%20Wave" width="100%" alt="Contribution Graph" />
-
-<br/><br/>
-
-<!-- Embedded Gruvbox Language Distribution Bar (Nix 90.1% / Shell 9.9%) -->
-<svg width="100%" height="8" viewBox="0 0 100 8" preserveAspectRatio="none" style="border-radius: 4px; overflow: hidden; margin-bottom: 10px;">
-  <rect width="90.1" height="8" fill="#8ec07c" />
-  <rect x="90.1" width="9.9" height="8" fill="#fabd2f" />
-</svg>
-
-[![Nix](https://img.shields.io/badge/Nix-90.1%25-8ec07c?style=flat-square&logo=nixos&logoColor=8ec07c&labelColor=282828)](https://github.com/Irgendeinwer/NixOS-Dotfiles)
-[![Shell](https://img.shields.io/badge/Shell-9.9%25-fabd2f?style=flat-square&logo=gnubash&logoColor=fabd2f&labelColor=282828)](https://github.com/Irgendeinwer/NixOS-Dotfiles)
-[![Hyprland](https://img.shields.io/badge/Wayland-Hyprland-fe8019?style=flat-square&logo=wayland&logoColor=fe8019&labelColor=282828)](https://github.com/Irgendeinwer/NixOS-Dotfiles)
-[![Kernel](https://img.shields.io/badge/Kernel-CachyOS-b8bb26?style=flat-square&logo=linux&logoColor=b8bb26&labelColor=282828)](https://github.com/Irgendeinwer/NixOS-Dotfiles)
-[![Editor](https://img.shields.io/badge/IDE-Nixvim-83a598?style=flat-square&logo=neovim&logoColor=83a598&labelColor=282828)](https://github.com/Irgendeinwer/NixOS-Dotfiles)
-
-</div>
-
----
-
-### Curated Spotlight
-
-> ✦ **[`shub39/Rush`](https://github.com/shub39/Rush)** — *An exceptionally clean companion app to search, save, and sync real-time lyrics.*
-
----
-
-<div align="center">
-
-### Connect
-
-[![Discord](https://img.shields.io/badge/Discord-@irgendeinwer-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=282828)](https://discord.com/users/775352250209796106)
-[![Signal](https://img.shields.io/badge/Signal-@irg.01-3A76F0?style=flat-square&logo=signal&logoColor=white&labelColor=282828)](https://signal.me/#p/@irg.01)
-[![Email](https://img.shields.io/badge/Email-irgendeinwer@proton.me-6D4AFF?style=flat-square&logo=proton&logoColor=white&labelColor=282828)](mailto:irgendeinwer@proton.me)
-[![Web Hub](https://img.shields.io/badge/Web_Hub-irgendeinwer.github.io-b8bb26?style=flat-square&logo=githubpages&logoColor=white&labelColor=282828)](https://irgendeinwer.github.io)
+<a href="https://irgendeinwer.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/link-site-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/link-site-light.svg">
+    <img alt="irgendeinwer.github.io" src="assets/link-site-dark.svg" height="34">
+  </picture>
+</a>&nbsp;
+<a href="https://discord.com/users/775352250209796106">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/link-discord-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/link-discord-light.svg">
+    <img alt="Discord @irgendeinwer" src="assets/link-discord-dark.svg" height="34">
+  </picture>
+</a>&nbsp;
+<a href="https://signal.me/#p/@irg.01">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/link-signal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/link-signal-light.svg">
+    <img alt="Signal @irg.01" src="assets/link-signal-dark.svg" height="34">
+  </picture>
+</a>&nbsp;
+<a href="mailto:irgendeinwer@proton.me">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg">
+    <img alt="Email irgendeinwer@proton.me" src="assets/link-email-dark.svg" height="34">
+  </picture>
+</a>
 
 </div>

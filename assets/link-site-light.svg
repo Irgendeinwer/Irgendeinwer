@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="34" viewBox="0 0 224 34" role="img" aria-label="irgendeinwer.github.io">
+  <rect x="0.5" y="0.5" width="223" height="33" rx="7" fill="#f2e5bc" stroke="#d5c4a1" stroke-width="1"/>
+  <g transform="translate(12 9)" fill="none" stroke="#6c782e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="8" cy="8" r="6.2"/><line x1="2" y1="8" x2="14" y2="8"/><path d="M8 1.8a9 9 0 0 1 2.4 6.2A9 9 0 0 1 8 14.2 9 9 0 0 1 5.6 8 9 9 0 0 1 8 1.8z"/>
+  </g>
+  <text x="36" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#3c3836">irgendeinwer.github.io</text>
+</svg>

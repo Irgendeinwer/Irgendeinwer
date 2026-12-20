@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="34" viewBox="0 0 224 34" role="img" aria-label="irgendeinwer@proton.me">
+  <rect x="0.5" y="0.5" width="223" height="33" rx="7" fill="#f2e5bc" stroke="#d5c4a1" stroke-width="1"/>
+  <g transform="translate(12 9)" fill="none" stroke="#c35e0a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.8" y="3.5" width="12.4" height="9" rx="1.6"/><path d="M2.2 4.3 8 8.8l5.8-4.5"/>
+  </g>
+  <text x="36" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#3c3836">irgendeinwer@proton.me</text>
+</svg>
